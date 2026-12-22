@@ -1,6 +1,4 @@
 from .composant import ComposantVentes
-from abc import ABC, abstractmethod
-
 
 class CompositeVentes(ComposantVentes):
     def __init__(self, nom: str):
